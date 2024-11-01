@@ -1,4 +1,4 @@
-# Yo welcome to my P2P-Simpy-with-Matplotlib wiki!
+# Hi, Welcome to my P2P-Simpy-with-Matplotlib wiki!
 
 ### STEP 1 - YOU NEED A PROGRAMMING ENVIRONMENT:
 I recommend PyCharm - https://www.jetbrains.com/pycharm/ 
